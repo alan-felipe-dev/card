@@ -1,0 +1,93 @@
+html {
+    font-family: 'Figtree', sans-serif;
+    background-color: var(--amarelo);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10%;
+}
+
+.container {
+    border: 1px solid #000;
+    border-radius: 10px;
+    box-shadow: 5px 5px 40px;
+    background-color: var(--branco);
+    animation: aparecer 5s;
+}
+
+.image {
+    padding: 20px;
+}
+
+.img {
+    border-radius: 10px;
+}
+
+.subtitle {
+    background-color: var(--amarelo);
+    width: 75px;
+    padding: 6px;
+    font-weight: 700;
+    border-radius: 5px;
+    margin-top: -30px;
+}
+
+.content {
+    width: 350px;
+    padding: 20px;
+}
+
+.text {
+    color: var(--cinza);
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.content .published {
+    font-size: 13px;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.content h1 {
+    font-size: 25px;
+    font-weight: 700;
+    width: 350px;
+    margin-top: 10px;
+}
+
+.content h1:hover {
+    color: var(--amarelo);
+    transition: 0.5s;
+}
+
+.profile {
+    display: flex;
+    padding: 20px;
+    margin-top: -10px;
+}
+
+.profile p {
+    align-content: center;
+    font-weight: 700;
+}
+
+.profile p:hover {
+    color: var(--amarelo);
+    transition: 0.5s;
+}
+
+.profile img {
+    width: 60%;
+}
+
+@keyframes aparecer {
+    from {
+      transform: translateX(0);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
